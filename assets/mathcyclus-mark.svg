@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 80" fill="none">
+  <title>MathCyclus MC 几何标志</title>
+  <desc>五点四边构成 M，右侧圆弧保留 114 度开口，圆心作为构造点。</desc>
+  <g stroke="#30224e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 64 26 16 44 64 62 16 80 64"/>
+    <path d="M135.2499 16.5172 A28 28 0 1 0 135.2499 63.4828"/>
+  </g>
+  <g fill="#f3edff" stroke="#7944ce" stroke-width="2.6">
+    <circle cx="8" cy="64" r="4.1"/><circle cx="26" cy="16" r="4.1"/>
+    <circle cx="44" cy="64" r="4.1"/><circle cx="62" cy="16" r="4.1"/>
+    <circle cx="80" cy="64" r="4.1"/>
+    <circle cx="135.2499" cy="16.5172" r="4.1"/>
+    <circle cx="135.2499" cy="63.4828" r="4.1"/>
+  </g>
+  <circle cx="120" cy="40" r="2.7" fill="#7944ce"/>
+</svg>
