@@ -3,11 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>吴梓帆（槿灵兮） | 数学教师个人主页</title>
-<meta name="description" content="吴梓帆（槿灵兮）的数学教学与写作。高中数学培优、国内与国际数学竞赛、数学建模，以及《高中数学培优手记》、课程讲义与 AutoTikz 交互图形。">
+<title>吴梓帆（槿灵兮）｜数学教师、作者与 MathCyclus 项目</title>
+<meta name="description" content="我是吴梓帆（槿灵兮），数学教师、《高中数学培优手记》合著者。这里收录中学数学课程、竞赛讲义、数学建模案例和我开发的数学工具。">
 <meta name="theme-color" content="#f8f7fb">
-<link rel="icon" href="assets/mathcyclus-mark.svg">
+<link rel="canonical" href="https://mathcyclu.com/">
+<link rel="icon" type="image/png" sizes="48x48" href="media/mc48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="media/mc192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="media/mc180.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="v11.css">
 </head>
 <body id="home" data-view="index">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -23,7 +27,7 @@
  <a class="brand" href="index.html"><img src="assets/mathcyclus-mark.svg" width="68" height="38" alt="">MathCyclus</a>
  <button id="menu" aria-expanded="false" aria-label="导航菜单" aria-controls="navigation"><svg class="icon"><use href="#menu-icon"/></svg></button>
  <nav id="navigation" aria-label="主导航">
-  <a data-nav="index" aria-current="page" href="index.html">首页</a><div class="works-entry"><a data-nav="courses" href="courses.html">教授课程</a><button class="shelf-toggle" aria-label="教授课程子菜单" aria-controls="menu-courses" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-courses" hidden><a href="courses.html#china" class="entry star">国内数学</a><a href="courses.html#global" class="entry gem">国际数学</a><a href="courses.html#foundation" class="entry compass">强基计划</a><a href="courses.html#junior" class="entry moon">十一中学初联</a><a href="courses.html#preparation" class="entry star">建模赛前课</a></div></div><div class="works-entry"><a data-nav="works" href="works.html">作品讲义</a><button class="shelf-toggle" aria-label="作品讲义子菜单" aria-controls="menu-works" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-works" hidden><a href="works.html#book" class="entry moon">出版教辅</a><a href="works.html#materials" class="entry star">课程讲义</a><a href="works.html#workbooks" class="entry gem">练习学册</a><a href="works.html#exams" class="entry compass">试卷组织</a></div></div><div class="works-entry"><a data-nav="modeling" href="modeling.html">数学建模</a><button class="shelf-toggle" aria-label="数学建模子菜单" aria-controls="menu-modeling" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-modeling" hidden><a href="modeling.html#students" class="entry star">学生获奖</a><a href="modeling.html#finalist" class="entry gem">F 奖论文</a><a href="modeling.html#personal" class="entry moon">个人奖项</a><a href="modeling.html#course" class="entry compass">赛前课程</a><a href="modeling.html#articles" class="entry star">相关文章</a></div></div><div class="works-entry"><a data-nav="projects" href="projects.html">个人项目</a><button class="shelf-toggle" aria-label="个人项目子菜单" aria-controls="menu-projects" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-projects" hidden><a href="projects.html#bank" class="entry compass">MathCyclus 题库</a><a href="projects.html#autotikz" class="entry star">AutoTikz</a><a href="projects.html#gallery" class="entry gem">图形示例</a><a href="projects.html#moye" class="entry moon">墨页 MoYe</a></div></div><a data-nav="about" href="about.html">其他信息</a><button class="contact" data-show="cooperate"><svg class="icon"><use href="#wechat"/></svg>课程合作</button>
+  <a data-nav="index" aria-current="page" href="index.html">首页</a><div class="works-entry"><a data-nav="courses" href="courses.html">教授课程</a><button class="shelf-toggle" aria-label="教授课程子菜单" aria-controls="menu-courses" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-courses" hidden><a href="courses.html#china" class="entry" data-emblem="china">国内数学</a><a href="courses.html#global" class="entry" data-emblem="global">国际数学</a><a href="courses.html#foundation" class="entry" data-emblem="foundation">强基计划</a><a href="courses.html#junior" class="entry" data-emblem="junior">十一中学初联</a><a href="courses.html#preparation" class="entry" data-emblem="preparation">建模赛前课</a></div></div><div class="works-entry"><a data-nav="works" href="works.html">作品讲义</a><button class="shelf-toggle" aria-label="作品讲义子菜单" aria-controls="menu-works" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-works" hidden><a href="works.html#book" class="entry" data-emblem="book">出版教辅</a><a href="works.html#materials" class="entry" data-emblem="materials">课程讲义</a><a href="works.html#workbooks" class="entry" data-emblem="workbooks">练习学册</a><a href="works.html#exams" class="entry" data-emblem="exams">试卷组织</a></div></div><div class="works-entry"><a data-nav="modeling" href="modeling.html">数学建模</a><button class="shelf-toggle" aria-label="数学建模子菜单" aria-controls="menu-modeling" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-modeling" hidden><a href="modeling.html#students" class="entry" data-emblem="students">学生获奖</a><a href="modeling.html#finalist" class="entry" data-emblem="finalist">F 奖论文</a><a href="modeling.html#personal" class="entry" data-emblem="personal">个人奖项</a><a href="modeling.html#course" class="entry" data-emblem="course">赛前课程</a><a href="modeling.html#articles" class="entry" data-emblem="articles">相关文章</a><a href="modeling.html#videos" class="entry" data-emblem="videos">相关视频</a></div></div><div class="works-entry"><a data-nav="projects" href="projects.html">个人项目</a><button class="shelf-toggle" aria-label="个人项目子菜单" aria-controls="menu-projects" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-projects" hidden><a href="projects.html#bank" class="entry" data-emblem="bank">MathCyclus 题库</a><a href="projects.html#autotikz" class="entry" data-emblem="autotikz">AutoTikZ</a><a href="projects.html#gallery" class="entry" data-emblem="gallery">图形示例</a><a href="projects.html#moye" class="entry" data-emblem="moye">墨页 MoYe</a></div></div><div class="works-entry"><a data-nav="about" href="about.html">其他信息</a><button class="shelf-toggle" aria-label="其他信息子菜单" aria-controls="menu-about" aria-expanded="false"><svg aria-hidden="true" width="13" height="9" viewBox="0 0 13 9"><path d="m2 2 4.5 4.5L11 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="shelf-menu" id="menu-about" hidden><a href="about.html#writing" class="entry" data-emblem="writing">知乎创作与荣誉</a><a href="about.html#teams" class="entry" data-emblem="teams">数学社团与团队</a><a href="about.html#zhihu" class="entry" data-emblem="zhihu">知乎代表作</a><a href="about.html#bilibili" class="entry" data-emblem="bilibili">哔哩哔哩代表作</a><a href="about.html#groups" class="entry" data-emblem="groups">QQ 交流群</a></div></div><button class="contact" data-show="cooperate"><svg class="icon"><use href="#wechat"/></svg>课程合作</button>
  </nav>
 </div></header>
 <main class="wrap" id="main"><section class="hero" aria-labelledby="hello">
@@ -52,28 +56,28 @@
   <button id="reset" title="重置为 116°" aria-label="重置扭转角"><svg class="icon" viewBox="0 0 24 24"><path d="M3 4v6h6M3.8 9a8.6 8.6 0 1 1 .8 8"/></svg></button></div>
  </figure>
 </section><section class="guide8">
- <h2 class="chapter"><span>教学与创作<small>TEACHING &amp; PROJECTS</small></span></h2>
+ <h2 class="chapter" data-emblem="guide"><span>教学与创作<small>TEACHING &amp; PROJECTS</small></span></h2>
  <article class="courses8 tile8">
-  <h3><a href="courses.html">教授课程 <span>↗</span></a></h3>
+  <h3><a href="courses.html" data-emblem="courses">教授课程 <span>↗</span></a></h3>
   <div>
-   <a href="courses.html#junior"><img src="assets/geometry.svg" alt=""><b>初中数学联赛</b><p>十一中学七年级暑期、秋季共 23 讲，按课次查阅讲义、练习与作业。</p><em>浏览初联资料 →</em></a>
-   <a href="courses.html#china"><img src="assets/chapter-compass.svg" alt=""><b>高中数学与竞赛</b><p>高考培优六个专题、北京女奥几何集训，以及清华、北大强基计划备考。</p><em>查看国内数学 →</em></a>
-   <a href="courses.html#global"><img src="assets/contest.svg" alt=""><b>国际数学</b><p>AMC、AIME 竞赛训练，AP、A-Level、IGCSE 课程与海外数学营准备。</p><em>查看国际数学 →</em></a>
+   <a href="courses.html#junior"><span class="course-mark11" data-emblem="junior" aria-hidden="true"></span><b>初中数学联赛</b><p>十一中学七年级暑期、秋季共 23 讲，按课次查阅讲义、练习与作业。</p><em>浏览初联资料 →</em></a>
+   <a href="courses.html#china"><span class="course-mark11" data-emblem="china" aria-hidden="true"></span><b>高中数学与竞赛</b><p>高考培优六个专题、北京女奥几何集训，以及清华、北大强基计划备考。</p><em>查看国内数学 →</em></a>
+   <a href="courses.html#global"><span class="course-mark11" data-emblem="global" aria-hidden="true"></span><b>国际数学</b><p>AMC、AIME 竞赛训练，AP、A-Level、IGCSE 课程与海外数学营准备。</p><em>查看国际数学 →</em></a>
   </div>
  </article>
  <div class="tilegrid8">
-  <article class="tile8"><h3><a href="works.html">作品讲义 <span>↗</span></a></h3>
-   <div class="book8"><a href="works.html#book"><img src="assets/cover.webp" loading="lazy" alt="高中数学培优手记"></a><div><b>高中数学培优手记</b><p>从不等式到函数与导数，和读者一起拆解解题思路。</p><a class="jump" href="book.html">阅读扫描版 →</a></div></div>
+  <article class="tile8"><h3><a href="works.html" data-emblem="works">作品讲义 <span>↗</span></a></h3>
+   <div class="book8"><a href="works.html#book"><img src="assets/cover.webp" loading="lazy" decoding="async" alt="高中数学培优手记"></a><div><b>高中数学培优手记</b><p>从不等式到函数与导数，和读者一起拆解解题思路。</p><a class="jump" href="book.html">阅读扫描版 →</a></div></div>
    <div class="tail8"><a href="works.html#materials">课程讲义</a><a href="works.html#workbooks">练习学册</a><a href="works.html#exams">试卷组织</a></div>
   </article>
-  <article class="tile8"><h3><a href="modeling.html">数学建模 <span>↗</span></a></h3>
-   <div class="book8"><a href="modeling.html#finalist"><img src="assets/routes.webp" alt="建模论文路线图" loading="lazy"></a><div><b>10 小时数学建模赛前课</b><p>从读题和分工开始，经历建模、计算和检验，最后写成一篇论文。</p><a class="jump" href="modeling.html#course">阅读七份课件 →</a></div></div>
+  <article class="tile8"><h3><a href="modeling.html" data-emblem="modeling">数学建模 <span>↗</span></a></h3>
+   <div class="book8"><a href="modeling.html#finalist"><img src="assets/routes.webp" alt="建模论文路线图" loading="lazy" decoding="async"></a><div><b>10 小时数学建模赛前课</b><p>从读题和分工开始，经历建模、计算和检验，最后写成一篇论文。</p><a class="jump" href="modeling.html#course">阅读七份课件 →</a></div></div>
    <div class="tail8"><a href="modeling.html#students">学生获奖</a><a href="modeling.html#finalist">F 奖论文</a><a href="modeling.html#articles">建模文章</a></div>
   </article>
-  <article class="tile8 list8"><h3><a href="projects.html">个人项目 <span>↗</span></a></h3>
-   <a href="projects.html#bank"><b>MathCyclus</b><span>题库检索与组卷</span></a><a href="projects.html#autotikz"><b>AutoTikz</b><span>动态几何与数学作图</span></a><a href="projects.html#moye"><b>墨页 MoYe</b><span>数学写作与排版</span></a>
+  <article class="tile8 list8"><h3><a href="projects.html" data-emblem="projects">个人项目 <span>↗</span></a></h3>
+   <a href="projects.html#bank"><b>MathCyclus</b><span>题库检索与组卷</span></a><a href="projects.html#autotikz"><b>AutoTikZ</b><span>动态几何与数学作图</span></a><a href="projects.html#moye"><b>墨页 MoYe</b><span>数学写作与排版</span></a>
   </article>
-  <article class="tile8 list8"><h3><a href="about.html">其他信息 <span>↗</span></a></h3>
+  <article class="tile8 list8"><h3><a href="about.html" data-emblem="about">其他信息 <span>↗</span></a></h3>
    <a href="about.html"><b>教育经历</b><span>数学与应用数学 · 数学教育</span></a><a href="about.html#writing"><b>知乎创作</b><span>数学话题优秀答主 · 知乎杯出题人</span></a><a href="works.html#journal"><b>期刊文章</b><span>《中小学数学》北京邀请赛题解</span></a>
   </article>
  </div>
@@ -86,4 +90,4 @@
  </div></div>
  <div class="end"><span>© 吴梓帆（槿灵兮）</span><a href="#home" data-top>回到顶部</a></div>
 </div></footer>
-<dialog id="wechat-dialog" aria-labelledby="wx-h"><h2 id="wx-h">微信公众号</h2><img width="230" height="230" src="assets/wechat.svg" alt="公众号二维码"><p>打开微信扫一扫，或在微信中长按识别。</p><a class="textlink" href="http://weixin.qq.com/r/MzpeRozEsNHPrcgl928h" rel="noopener noreferrer" target="_blank">打开公众号链接</a></dialog><dialog id="cooperate" aria-labelledby="coop-title"><h2 id="coop-title">课程合作</h2><p>欢迎通过微信联系我。可以先说说学生的年级、想学的内容和目前遇到的困难。</p><div class="copyline"><svg class="icon"><use href="#wechat"/></svg><strong>MathCyclus_Jinx</strong><button id="copy2">复制微信号</button></div></dialog><dialog id="image7" aria-labelledby="img-title7"><h2 id="img-title7"></h2><button id="detail7" aria-pressed="false">放大细节</button><div class="img-box7"><img alt="" id="zoom7"></div></dialog><script src="geometry.js"></script><script src="site.js"></script></body></html>
+<dialog id="wechat-dialog" aria-labelledby="wx-h"><h2 id="wx-h">微信公众号</h2><img width="230" height="230" src="assets/wechat.svg" alt="公众号二维码"><p>打开微信扫一扫，或在微信中长按识别。</p><a class="textlink" href="http://weixin.qq.com/r/MzpeRozEsNHPrcgl928h" rel="noopener noreferrer" target="_blank">打开公众号链接</a></dialog><dialog id="cooperate" aria-labelledby="coop-title"><h2 id="coop-title">课程合作</h2><p>欢迎通过微信联系我。可以先说说学生的年级、想学的内容和目前遇到的困难。</p><div class="copyline"><svg class="icon"><use href="#wechat"/></svg><strong>MathCyclus_Jinx</strong><button id="copy2">复制微信号</button></div></dialog><dialog id="image7" aria-labelledby="img-title7"><h2 id="img-title7"></h2><button id="detail7" aria-pressed="false">放大细节</button><div class="img-box7"><img alt="" id="zoom7"></div></dialog><script src="geometry.js"></script><script src="site.js?v=11"></script></body></html>
